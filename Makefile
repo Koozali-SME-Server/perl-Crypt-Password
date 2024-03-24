@@ -1,6 +1,4 @@
-# Makefile for source rpm: daemontools
-# $Id: Makefile,v 1.1 2016/02/04 12:24:52 vip-ire Exp $
-NAME := daemontools
+NAME := perl-Crypt-Password
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common
